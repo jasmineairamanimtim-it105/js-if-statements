@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>User Confirmation Status</title>
+</head>
+<body>
+    <h2>User Confirmation Status</h2>
+    <button onclick="confirmUser()">Click to Start Confirmation</button>
+    <p id="status">User Confirmation Status: </p>
+    <script>
+        function confirmUser() {
+            let userConfirmed = confirm("Do you confirm?");
+            let statusText = userConfirmed ? "Confirmed" : "Not Confirmed";
+            document.getElementById("status").innerText = "User Confirmation Status: " + statusText;
+        }
+    </script>
+</body>
+</html>
